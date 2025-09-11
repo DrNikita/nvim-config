@@ -51,4 +51,9 @@ return require('packer').startup(function()
 			require('plugins/cmp')
 		end
 	}
+
+	use {
+		"catppuccin/nvim", 
+		as = "catppuccin" 
+	}	
 end)
