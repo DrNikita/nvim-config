@@ -1,0 +1,7 @@
+require('base/search')
+require('base/tabs')
+require('base/other')
+require('plugins/packer_install')
+require('keys/alias')
+require('keys/main')
+require('keys/plugins')
