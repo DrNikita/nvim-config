@@ -1,15 +1,22 @@
 require("catppuccin").setup {
     color_overrides = {
         all = {
-            text = "#ffffff",
+            text = "#30ACBF",
         },
         latte = {
-            base = "#ff0000",
+            base = "#000000",
             mantle = "#242424",
             crust = "#474747",
         },
-        frappe = {},
-        macchiato = {},
-        mocha = {},
-    }
+    },
+		custom_highlights = function(colors)
+			return {
+        Comment    = { fg = colors.flamingo },
+        TabLineSel = { bg = colors.pink },
+        CmpBorder  = { fg = colors.surface2 },
+        Pmenu      = { bg = colors.none },
+			}
+		end,
 }
+
+vim.cmd.colorscheme "catppuccin"
